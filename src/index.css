@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif-kr: "Gowun Batang", Georgia, serif;
+    --font-sans-kr: "Plus Jakarta Sans", "Noto Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono-kr: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+    --bg-canvas: #FAF5EB;
+    --bg-surface: #FFFFFF;
+    --bg-surface-muted: #F4EFE4;
+    --bg-header: rgba(250, 245, 235, 0.92);
+    --border-subtle: #E6DFD1;
+    --border-strong: #CFC5B2;
+    --text-primary: #1F1B16;
+    --text-secondary: #595145;
+    --text-muted: #7C7263;
+    --accent-bg: #1E3A5F;
+    --accent-hover: #162C49;
+    --accent-text: #FFFFFF;
+    --accent-ink: #1E3A5F;
+    --accent-soft: rgba(24, 24, 27, 0.05);
+    --secondary-active-bg: #2C241B;
+    --secondary-active-text: #FFFFFF;
+  }
+
+  body {
+    font-family: var(--font-sans-kr);
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+  }
+}
+
+.font-serif-editorial {
+  font-family: var(--font-serif-kr);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono-kr);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

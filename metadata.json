@@ -1,0 +1,6 @@
+{
+  "name": "여운 — 오늘의 감동 일기",
+  "description": "하루 속 마음을 울린 작은 감동과 고마움을 천천히 적어 남기는 감성 일기장입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
